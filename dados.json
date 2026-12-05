@@ -1,6 +1,32 @@
 {
-    "ultima_atualizacao": "05/12/2026 06:02",
+    "ultima_atualizacao": "05/12/2026 19:52",
     "status_conexao": 200,
-    "tabela": [],
+    "tabela": [
+        [
+            "",
+            "Atleta - Equipe",
+            "Artilharia"
+        ],
+        [
+            "1º",
+            "vinicius soares pereira linscbv jaqueira",
+            "14"
+        ],
+        [
+            "2º",
+            "carlos gabriel bernardes leonidiocolégio apoio",
+            "14"
+        ],
+        [
+            "3º",
+            "davi lucas nunes mota da fonsecacolégio gge",
+            "12"
+        ],
+        [
+            "4º",
+            "guilherme nunes coutinho de almeida filhocolégio eximius",
+            "10"
+        ]
+    ],
     "jogos": []
 }
